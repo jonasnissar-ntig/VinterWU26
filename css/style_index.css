@@ -1,0 +1,17 @@
+main {
+    display: grid;
+    grid-template-areas:
+        'uhd uhd uhd uhd'
+        'hr1 hr1 hr1 hr1'
+    ;
+
+    background-color: var(--azure-mist-dark);
+}
+
+.universal_header {
+    grid-area: uhd;
+}
+
+.hero_1 {
+    grid-area: hr1;
+}

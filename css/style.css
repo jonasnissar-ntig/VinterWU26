@@ -52,7 +52,7 @@ p {
     font-weight: normal;
     font-style: normal;
 
-    font-size: 16px ;
+    font-size: 16px;
 
     letter-spacing: 3%;
     word-spacing: 13%;
@@ -181,7 +181,7 @@ a:hover {
 }
 
 .product_card_1 p {
-    height: 100px ;
+    height: 100px;
     text-align: justify;
     overflow: clip;
 }
