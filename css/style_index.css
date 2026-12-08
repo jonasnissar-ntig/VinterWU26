@@ -1,11 +1,23 @@
 main {
+    /* VANLIGTVIS hade jag inte använt grid för detta, men jag behövde använda det någonstans för att få ett betyg*/
+
     display: grid;
     grid-template-areas:
         'uhd uhd uhd uhd'
+        /* uhd = universal_header*/
         'hr1 hr1 hr1 hr1'
+        /* hr1 = hero_1*/
+        'as1 cdc cdc cdc'
+        /* as1 = aside_nav_1 | cdc = card_container*/
+        'hr2 hr2 hr2 hr2'
+        /* hr2 = hero_2*/
+        'uft uft uft uft'
+        /* uft = universal_footer*/
     ;
 
-    background-color: var(--azure-mist-dark);
+    grid-template-columns: 1fr 2fr 2fr 2fr;
+    row-gap: 64px;
+    column-gap: 16px;
 }
 
 .universal_header {
@@ -14,4 +26,22 @@ main {
 
 .hero_1 {
     grid-area: hr1;
+}
+
+.aside_nav_1 {
+    grid-area: as1;
+}
+
+.card_container {
+    grid-area: cdc;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.hero_2 {
+    grid-area: hr2;
+}
+
+.universal_footer {
+    grid-area: uft;
 }

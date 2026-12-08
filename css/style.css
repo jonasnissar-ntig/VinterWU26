@@ -1,5 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 
+html {
+    background-color: var(--azure-mist-dark);
+}
+
 :root {
     --bubblegum-pink: #FF6B81;
     --bubblegum-pink-dark: #FF5D75;
@@ -136,7 +140,7 @@ a:hover {
 
 /* ASIDE NAV 1 */
 .aside_nav_1 {
-    display: inline-flex;
+    display: flex;
     flex-direction: column;
 
     justify-content: space-between;
@@ -149,6 +153,8 @@ a:hover {
 
     max-width: 200px;
     min-width: 100px;
+
+    height: max-content;
 }
 
 .aside_nav_1 section {
@@ -169,7 +175,7 @@ a:hover {
     justify-content: space-between;
     align-items: center;
 
-    padding: 20px 16px 36px 16px;
+    padding: 0 16px 0 16px;
     width: 200px;
 
     overflow: clip;
@@ -239,4 +245,18 @@ a:hover {
 
 .universal_footer div a {
     font-weight: lighter;
+}
+
+.divider_1 {
+    display: flex;
+    flex-direction: row;
+
+    justify-content: left;
+
+    padding: 0 0 0 16px;
+
+    max-width: 40%;
+
+    background-color: var(--bubblegum-pink);
+    border-radius: 8px;
 }

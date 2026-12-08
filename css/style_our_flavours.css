@@ -1,0 +1,81 @@
+main {
+    display: grid;
+    grid-template-areas:
+        'uhd uhd uhd uhd'
+        'as1 hr2 hr2 hr2'
+        'div div div div'
+        /* div = divider_1*/
+        'cdc cdc cdc cdc'
+        'div2 div2 div2 div2'
+        'cdc2 cdc2 cdc2 cdc2'
+        'div3 div3 div3 div3'
+        'cdc3 cdc3 cdc3 cdc3'
+        'div4 div4 div4 div4'
+        'cdc4 cdc4 cdc4 cdc4'
+        'uft uft uft uft'
+    ;
+
+    grid-template-columns: 1fr 2fr 2fr 2fr;
+    row-gap: 48px;
+    column-gap: 16px;
+}
+
+.universal_header {
+    grid-area: uhd;
+}
+
+.aside_nav_1 {
+    grid-area: as1;
+}
+
+.hero_2 {
+    grid-area: hr2;
+}
+
+#divider_1 {
+    grid-area: div;
+}
+
+#divider_2 {
+    grid-area: div2;
+}
+
+#divider_3 {
+    grid-area: div3;
+}
+
+#divider_4 {
+    grid-area: div4;
+}
+
+#card_container_1 {
+    grid-area: cdc;
+    display: flex;
+
+    justify-content: space-evenly;
+}
+
+#card_container_2 {
+    grid-area: cdc2;
+    display: flex;
+
+    justify-content: space-evenly;
+}
+
+#card_container_3 {
+    grid-area: cdc3;
+    display: flex;
+
+    justify-content: space-evenly;
+}
+
+#card_container_4 {
+    grid-area: cdc4;
+    display: flex;
+
+    justify-content: space-evenly;
+}
+
+.universal_footer {
+    grid-area: uft;
+}
